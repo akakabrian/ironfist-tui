@@ -1,0 +1,6 @@
+{
+  "venvPath": ".",
+  "venv": ".venv",
+  "include": ["ironfist_tui", "tests"],
+  "reportMissingImports": "none"
+}

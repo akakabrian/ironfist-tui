@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ironfist-tui"
+version = "0.1.0"
+description = "Clean-room TUI boxing game inspired by Mike Tyson's Punch-Out!! (1987)."
+requires-python = ">=3.10"
+dependencies = ["textual>=0.47", "numpy>=1.24"]
+
+[project.scripts]
+ironfist = "ironfist_tui.app:main"
+
+[tool.setuptools.packages.find]
+include = ["ironfist_tui*"]
